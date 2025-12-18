@@ -1,0 +1,23 @@
+[01-Dec-2025 08:33:56 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 08:33:56 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[01-Dec-2025 08:34:05 UTC] PHP Warning:  hash_file(composer-setup.php): Failed to open stream: No such file or directory in Command line code on line 1
+[01-Dec-2025 08:34:05 UTC] PHP Warning:  unlink(composer-setup.php): No such file or directory in Command line code on line 1
+[01-Dec-2025 08:46:01 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 08:46:01 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[01-Dec-2025 09:04:40 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 09:04:40 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[01-Dec-2025 09:05:14 UTC] PHP Warning:  hash_file(composer-setup.php): Failed to open stream: No such file or directory in Command line code on line 1
+[01-Dec-2025 09:05:14 UTC] PHP Warning:  unlink(composer-setup.php): No such file or directory in Command line code on line 1
+[01-Dec-2025 09:08:47 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 09:08:47 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[01-Dec-2025 09:10:31 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 09:10:31 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[01-Dec-2025 09:10:44 UTC] PHP Warning:  hash_file(composer-setup.php): Failed to open stream: No such file or directory in Command line code on line 1
+[01-Dec-2025 09:10:44 UTC] PHP Warning:  unlink(composer-setup.php): No such file or directory in Command line code on line 1
+[01-Dec-2025 09:13:51 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[01-Dec-2025 09:13:51 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[09-Dec-2025 07:46:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/hasitha/public_html/laravel/routes/web.php:5
+Stack trace:
+#0 Command line code(1): include()
+#1 {main}
+  thrown in /home/hasitha/public_html/laravel/routes/web.php on line 5

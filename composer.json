@@ -1,0 +1,6 @@
+{
+    "require": {
+        "laravel/jetstream": "^4.3",
+        "laravel/ui": "^4.6"
+    }
+}

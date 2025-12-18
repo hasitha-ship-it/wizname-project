@@ -1,0 +1,2 @@
+[08-Dec-2025 10:40:26 UTC] PHP Parse error:  syntax error, unexpected token "{", expecting "function" or "const" in app/Http/Controllers/DomainCheckController.php on line 656
+[08-Dec-2025 10:40:48 UTC] PHP Parse error:  Unmatched '}' in app/Http/Controllers/DomainCheckController.php on line 688

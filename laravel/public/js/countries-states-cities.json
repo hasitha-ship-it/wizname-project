@@ -1,0 +1,672 @@
+{
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "code": "AF",
+      "states": [
+        {"name": "Badakhshan", "cities": ["Fayzabad", "Baharak", "Ishkashim"]},
+        {"name": "Badghis", "cities": ["Qala-e-Naw"]},
+        {"name": "Kabul", "cities": ["Kabul", "Paghman", "Char Asiab"]},
+        {"name": "Kandahar", "cities": ["Kandahar", "Spin Boldak", "Arghandab"]},
+        {"name": "Herat", "cities": ["Herat", "Shindand", "Ghoryan"]}
+      ]
+    },
+    {
+      "name": "Albania",
+      "code": "AL",
+      "states": [
+        {"name": "Tirana", "cities": ["Tirana", "Kamez", "Kavaje"]},
+        {"name": "Durres", "cities": ["Durrës", "Shijak", "Sukth"]},
+        {"name": "Vlore", "cities": ["Vlorë", "Orikum", "Selenicë"]}
+      ]
+    },
+    {
+      "name": "Algeria",
+      "code": "DZ",
+      "states": [
+        {"name": "Algiers", "cities": ["Algiers", "Bab El Oued", "Hussein Dey"]},
+        {"name": "Oran", "cities": ["Oran", "Bir El Djir", "Es Senia"]},
+        {"name": "Constantine", "cities": ["Constantine", "El Khroub", "Hamma Bouziane"]}
+      ]
+    },
+    {
+      "name": "Argentina",
+      "code": "AR",
+      "states": [
+        {"name": "Buenos Aires", "cities": ["Buenos Aires", "La Plata", "Mar del Plata", "Bahía Blanca", "Quilmes", "Avellaneda"]},
+        {"name": "Córdoba", "cities": ["Córdoba", "Villa Carlos Paz", "Río Cuarto", "Villa María"]},
+        {"name": "Santa Fe", "cities": ["Rosario", "Santa Fe", "Rafaela", "Venado Tuerto"]},
+        {"name": "Mendoza", "cities": ["Mendoza", "San Rafael", "Godoy Cruz", "Luján de Cuyo"]}
+      ]
+    },
+    {
+      "name": "Australia",
+      "code": "AU",
+      "states": [
+        {"name": "New South Wales", "cities": ["Sydney", "Newcastle", "Wollongong", "Parramatta", "Liverpool", "Penrith", "Blacktown"]},
+        {"name": "Victoria", "cities": ["Melbourne", "Geelong", "Ballarat", "Bendigo", "Frankston", "Dandenong"]},
+        {"name": "Queensland", "cities": ["Brisbane", "Gold Coast", "Townsville", "Cairns", "Toowoomba", "Mackay"]},
+        {"name": "Western Australia", "cities": ["Perth", "Fremantle", "Mandurah", "Bunbury", "Kalgoorlie"]},
+        {"name": "South Australia", "cities": ["Adelaide", "Mount Gambier", "Whyalla", "Murray Bridge"]},
+        {"name": "Tasmania", "cities": ["Hobart", "Launceston", "Devonport", "Burnie"]}
+      ]
+    },
+    {
+      "name": "Austria",
+      "code": "AT",
+      "states": [
+        {"name": "Vienna", "cities": ["Vienna"]},
+        {"name": "Lower Austria", "cities": ["St. Pölten", "Wiener Neustadt", "Baden", "Amstetten"]},
+        {"name": "Upper Austria", "cities": ["Linz", "Wels", "Steyr", "Leonding"]},
+        {"name": "Tyrol", "cities": ["Innsbruck", "Kufstein", "Hall in Tirol"]}
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BD",
+      "states": [
+        {"name": "Dhaka", "cities": ["Dhaka", "Narayanganj", "Gazipur", "Tongi", "Savar"]},
+        {"name": "Chittagong", "cities": ["Chittagong", "Cox's Bazar", "Comilla", "Brahmanbaria"]},
+        {"name": "Rajshahi", "cities": ["Rajshahi", "Bogra", "Pabna", "Sirajganj"]},
+        {"name": "Khulna", "cities": ["Khulna", "Jessore", "Satkhira", "Bagerhat"]},
+        {"name": "Sylhet", "cities": ["Sylhet", "Moulvibazar", "Habiganj", "Sunamganj"]}
+      ]
+    },
+    {
+      "name": "Belgium",
+      "code": "BE",
+      "states": [
+        {"name": "Brussels", "cities": ["Brussels", "Schaerbeek", "Anderlecht", "Ixelles"]},
+        {"name": "Antwerp", "cities": ["Antwerp", "Mechelen", "Turnhout", "Lier"]},
+        {"name": "Flemish Brabant", "cities": ["Leuven", "Vilvoorde", "Halle", "Aarschot"]},
+        {"name": "East Flanders", "cities": ["Ghent", "Aalst", "Sint-Niklaas", "Dendermonde"]}
+      ]
+    },
+    {
+      "name": "Brazil",
+      "code": "BR",
+      "states": [
+        {"name": "São Paulo", "cities": ["São Paulo", "Campinas", "Guarulhos", "Santos", "Osasco", "Ribeirão Preto", "Sorocaba"]},
+        {"name": "Rio de Janeiro", "cities": ["Rio de Janeiro", "Niterói", "Duque de Caxias", "Nova Iguaçu", "Petrópolis"]},
+        {"name": "Minas Gerais", "cities": ["Belo Horizonte", "Uberlândia", "Contagem", "Juiz de Fora", "Betim"]},
+        {"name": "Bahia", "cities": ["Salvador", "Feira de Santana", "Vitória da Conquista", "Camaçari"]},
+        {"name": "Paraná", "cities": ["Curitiba", "Londrina", "Maringá", "Ponta Grossa", "Cascavel"]},
+        {"name": "Rio Grande do Sul", "cities": ["Porto Alegre", "Caxias do Sul", "Pelotas", "Canoas", "Santa Maria"]}
+      ]
+    },
+    {
+      "name": "Canada",
+      "code": "CA",
+      "states": [
+        {"name": "Ontario", "cities": ["Toronto", "Ottawa", "Mississauga", "Hamilton", "London", "Kitchener", "Windsor"]},
+        {"name": "Quebec", "cities": ["Montreal", "Quebec City", "Laval", "Gatineau", "Longueuil", "Sherbrooke"]},
+        {"name": "British Columbia", "cities": ["Vancouver", "Surrey", "Victoria", "Burnaby", "Richmond", "Abbotsford"]},
+        {"name": "Alberta", "cities": ["Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert"]},
+        {"name": "Manitoba", "cities": ["Winnipeg", "Brandon", "Steinbach", "Thompson"]},
+        {"name": "Saskatchewan", "cities": ["Saskatoon", "Regina", "Prince Albert", "Moose Jaw"]}
+      ]
+    },
+    {
+      "name": "Chile",
+      "code": "CL",
+      "states": [
+        {"name": "Santiago Metropolitan", "cities": ["Santiago", "Puente Alto", "Maipú", "La Florida", "San Bernardo"]},
+        {"name": "Valparaíso", "cities": ["Valparaíso", "Viña del Mar", "Quilpué", "Villa Alemana"]},
+        {"name": "Biobío", "cities": ["Concepción", "Talcahuano", "Los Ángeles", "Chillán"]}
+      ]
+    },
+    {
+      "name": "China",
+      "code": "CN",
+      "states": [
+        {"name": "Beijing", "cities": ["Beijing"]},
+        {"name": "Shanghai", "cities": ["Shanghai"]},
+        {"name": "Guangdong", "cities": ["Guangzhou", "Shenzhen", "Dongguan", "Foshan", "Zhuhai", "Shantou"]},
+        {"name": "Shandong", "cities": ["Jinan", "Qingdao", "Yantai", "Weifang", "Zibo"]},
+        {"name": "Jiangsu", "cities": ["Nanjing", "Suzhou", "Wuxi", "Changzhou", "Nantong"]},
+        {"name": "Sichuan", "cities": ["Chengdu", "Mianyang", "Deyang", "Nanchong"]},
+        {"name": "Zhejiang", "cities": ["Hangzhou", "Ningbo", "Wenzhou", "Jinhua", "Taizhou"]}
+      ]
+    },
+    {
+      "name": "Colombia",
+      "code": "CO",
+      "states": [
+        {"name": "Bogotá", "cities": ["Bogotá"]},
+        {"name": "Antioquia", "cities": ["Medellín", "Bello", "Itagüí", "Envigado"]},
+        {"name": "Valle del Cauca", "cities": ["Cali", "Palmira", "Buenaventura", "Tuluá"]},
+        {"name": "Atlántico", "cities": ["Barranquilla", "Soledad", "Malambo", "Sabanagrande"]}
+      ]
+    },
+    {
+      "name": "Czech Republic",
+      "code": "CZ",
+      "states": [
+        {"name": "Prague", "cities": ["Prague"]},
+        {"name": "Central Bohemia", "cities": ["Kladno", "Mladá Boleslav", "Příbram"]},
+        {"name": "South Moravian", "cities": ["Brno", "Vyškov", "Znojmo", "Hodonín"]},
+        {"name": "Moravian-Silesian", "cities": ["Ostrava", "Havířov", "Opava", "Karviná"]}
+      ]
+    },
+    {
+      "name": "Denmark",
+      "code": "DK",
+      "states": [
+        {"name": "Capital Region", "cities": ["Copenhagen", "Frederiksberg", "Gentofte", "Gladsaxe"]},
+        {"name": "Central Denmark", "cities": ["Aarhus", "Randers", "Horsens", "Vejle"]},
+        {"name": "Southern Denmark", "cities": ["Odense", "Esbjerg", "Kolding", "Vejle"]},
+        {"name": "Zealand", "cities": ["Roskilde", "Køge", "Holbæk", "Næstved"]}
+      ]
+    },
+    {
+      "name": "Egypt",
+      "code": "EG",
+      "states": [
+        {"name": "Cairo", "cities": ["Cairo", "Giza", "Shubra El Kheima", "6th of October City"]},
+        {"name": "Alexandria", "cities": ["Alexandria", "Borg El Arab", "Abu Qir"]},
+        {"name": "Giza", "cities": ["Giza", "Al Haram", "Faisal"]},
+        {"name": "Qalyubia", "cities": ["Banha", "Qalyub", "Shubra El Kheima"]},
+        {"name": "Sharqia", "cities": ["Zagazig", "10th of Ramadan", "Bilbeis"]}
+      ]
+    },
+    {
+      "name": "Finland",
+      "code": "FI",
+      "states": [
+        {"name": "Uusimaa", "cities": ["Helsinki", "Espoo", "Vantaa", "Kauniainen"]},
+        {"name": "Pirkanmaa", "cities": ["Tampere", "Ylöjärvi", "Nokia", "Kangasala"]},
+        {"name": "Southwest Finland", "cities": ["Turku", "Kaarina", "Raisio", "Salo"]},
+        {"name": "North Ostrobothnia", "cities": ["Oulu", "Raahe", "Kempele", "Nivala"]}
+      ]
+    },
+    {
+      "name": "France",
+      "code": "FR",
+      "states": [
+        {"name": "Île-de-France", "cities": ["Paris", "Boulogne-Billancourt", "Saint-Denis", "Argenteuil", "Montreuil", "Nanterre"]},
+        {"name": "Provence-Alpes-Côte d'Azur", "cities": ["Marseille", "Nice", "Toulon", "Aix-en-Provence", "Cannes"]},
+        {"name": "Auvergne-Rhône-Alpes", "cities": ["Lyon", "Grenoble", "Saint-Étienne", "Villeurbanne", "Clermont-Ferrand"]},
+        {"name": "Nouvelle-Aquitaine", "cities": ["Bordeaux", "Limoges", "Poitiers", "Pau", "La Rochelle"]},
+        {"name": "Occitanie", "cities": ["Toulouse", "Montpellier", "Nîmes", "Perpignan", "Béziers"]},
+        {"name": "Hauts-de-France", "cities": ["Lille", "Amiens", "Roubaix", "Tourcoing", "Dunkirk"]}
+      ]
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "states": [
+        {"name": "Bavaria", "cities": ["Munich", "Nuremberg", "Augsburg", "Regensburg", "Ingolstadt", "Würzburg"]},
+        {"name": "North Rhine-Westphalia", "cities": ["Cologne", "Düsseldorf", "Dortmund", "Essen", "Duisburg", "Bochum"]},
+        {"name": "Baden-Württemberg", "cities": ["Stuttgart", "Mannheim", "Karlsruhe", "Freiburg", "Heidelberg"]},
+        {"name": "Berlin", "cities": ["Berlin"]},
+        {"name": "Hamburg", "cities": ["Hamburg"]},
+        {"name": "Hesse", "cities": ["Frankfurt", "Wiesbaden", "Kassel", "Darmstadt", "Offenbach"]}
+      ]
+    },
+    {
+      "name": "Greece",
+      "code": "GR",
+      "states": [
+        {"name": "Attica", "cities": ["Athens", "Piraeus", "Kallithea", "Nikaia"]},
+        {"name": "Central Macedonia", "cities": ["Thessaloniki", "Katerini", "Serres", "Veria"]},
+        {"name": "Crete", "cities": ["Heraklion", "Chania", "Rethymno", "Agios Nikolaos"]},
+        {"name": "Western Greece", "cities": ["Patras", "Agrinio", "Messolonghi"]}
+      ]
+    },
+    {
+      "name": "Hungary",
+      "code": "HU",
+      "states": [
+        {"name": "Budapest", "cities": ["Budapest"]},
+        {"name": "Pest", "cities": ["Érd", "Gödöllő", "Dunakeszi", "Budaörs"]},
+        {"name": "Borsod-Abaúj-Zemplén", "cities": ["Miskolc", "Kazincbarcika", "Ózd", "Tiszaújváros"]},
+        {"name": "Hajdú-Bihar", "cities": ["Debrecen", "Hajdúböszörmény", "Hajdúnánás"]}
+      ]
+    },
+    {
+      "name": "India",
+      "code": "IN",
+      "states": [
+        {"name": "Maharashtra", "cities": ["Mumbai", "Pune", "Nagpur", "Thane", "Nashik", "Aurangabad"]},
+        {"name": "Karnataka", "cities": ["Bangalore", "Mysore", "Hubli", "Mangalore", "Belgaum"]},
+        {"name": "Tamil Nadu", "cities": ["Chennai", "Coimbatore", "Madurai", "Tiruchirappalli", "Salem"]},
+        {"name": "West Bengal", "cities": ["Kolkata", "Asansol", "Siliguri", "Durgapur", "Bardhaman"]},
+        {"name": "Gujarat", "cities": ["Ahmedabad", "Surat", "Vadodara", "Rajkot", "Bhavnagar"]},
+        {"name": "Delhi", "cities": ["New Delhi", "Delhi", "Dwarka", "Rohini"]},
+        {"name": "Uttar Pradesh", "cities": ["Lucknow", "Kanpur", "Agra", "Varanasi", "Allahabad", "Meerut"]},
+        {"name": "Rajasthan", "cities": ["Jaipur", "Jodhpur", "Kota", "Bikaner", "Ajmer"]},
+        {"name": "Kerala", "cities": ["Thiruvananthapuram", "Kochi", "Kozhikode", "Thrissur", "Kannur"]},
+        {"name": "Punjab", "cities": ["Chandigarh", "Ludhiana", "Amritsar", "Jalandhar", "Patiala"]}
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "code": "ID",
+      "states": [
+        {"name": "Jakarta", "cities": ["Jakarta", "Bekasi", "Depok", "Tangerang", "Bogor"]},
+        {"name": "West Java", "cities": ["Bandung", "Bekasi", "Depok", "Cimahi", "Tasikmalaya"]},
+        {"name": "East Java", "cities": ["Surabaya", "Malang", "Kediri", "Blitar", "Mojokerto"]},
+        {"name": "Central Java", "cities": ["Semarang", "Surakarta", "Salatiga", "Magelang"]},
+        {"name": "Bali", "cities": ["Denpasar", "Badung", "Gianyar", "Tabanan"]}
+      ]
+    },
+    {
+      "name": "Iran",
+      "code": "IR",
+      "states": [
+        {"name": "Tehran", "cities": ["Tehran", "Karaj", "Eslamshahr", "Shahriar"]},
+        {"name": "Khorasan Razavi", "cities": ["Mashhad", "Neyshabur", "Sabzevar", "Torbat-e Heydarieh"]},
+        {"name": "Isfahan", "cities": ["Isfahan", "Kashan", "Najafabad", "Khomeini Shahr"]},
+        {"name": "Fars", "cities": ["Shiraz", "Marvdasht", "Jahrom", "Kazerun"]}
+      ]
+    },
+    {
+      "name": "Iraq",
+      "code": "IQ",
+      "states": [
+        {"name": "Baghdad", "cities": ["Baghdad"]},
+        {"name": "Basra", "cities": ["Basra", "Zubair", "Abu Al-Khaseeb"]},
+        {"name": "Nineveh", "cities": ["Mosul", "Tel Afar", "Sinjar"]},
+        {"name": "Erbil", "cities": ["Erbil", "Makhmur", "Shaqlawa"]}
+      ]
+    },
+    {
+      "name": "Ireland",
+      "code": "IE",
+      "states": [
+        {"name": "Dublin", "cities": ["Dublin", "Swords", "Tallaght", "Blanchardstown"]},
+        {"name": "Cork", "cities": ["Cork", "Ballincollig", "Carrigaline", "Cobh"]},
+        {"name": "Galway", "cities": ["Galway", "Tuam", "Ballinasloe", "Loughrea"]},
+        {"name": "Limerick", "cities": ["Limerick", "Newcastle West", "Kilmallock"]}
+      ]
+    },
+    {
+      "name": "Israel",
+      "code": "IL",
+      "states": [
+        {"name": "Tel Aviv", "cities": ["Tel Aviv", "Ramat Gan", "Holon", "Bat Yam"]},
+        {"name": "Jerusalem", "cities": ["Jerusalem", "Ma'ale Adumim", "Mevaseret Zion"]},
+        {"name": "Haifa", "cities": ["Haifa", "Nesher", "Kiryat Ata", "Tirat Carmel"]},
+        {"name": "Central", "cities": ["Rishon LeZion", "Petah Tikva", "Netanya", "Rehovot"]}
+      ]
+    },
+    {
+      "name": "Italy",
+      "code": "IT",
+      "states": [
+        {"name": "Lazio", "cities": ["Rome", "Latina", "Aprilia", "Fiumicino", "Guidonia Montecelio"]},
+        {"name": "Lombardy", "cities": ["Milan", "Brescia", "Monza", "Bergamo", "Como"]},
+        {"name": "Campania", "cities": ["Naples", "Salerno", "Giugliano", "Torre del Greco"]},
+        {"name": "Sicily", "cities": ["Palermo", "Catania", "Messina", "Syracuse", "Marsala"]},
+        {"name": "Piedmont", "cities": ["Turin", "Novara", "Alessandria", "Asti"]},
+        {"name": "Veneto", "cities": ["Venice", "Verona", "Padua", "Vicenza", "Treviso"]}
+      ]
+    },
+    {
+      "name": "Japan",
+      "code": "JP",
+      "states": [
+        {"name": "Tokyo", "cities": ["Tokyo", "Setagaya", "Nerima", "Ōta", "Suginami"]},
+        {"name": "Osaka", "cities": ["Osaka", "Sakai", "Higashiōsaka", "Hirakata"]},
+        {"name": "Kanagawa", "cities": ["Yokohama", "Kawasaki", "Sagamihara", "Fujisawa"]},
+        {"name": "Aichi", "cities": ["Nagoya", "Toyohashi", "Okazaki", "Toyota"]},
+        {"name": "Hokkaido", "cities": ["Sapporo", "Asahikawa", "Hakodate", "Kushiro"]},
+        {"name": "Fukuoka", "cities": ["Fukuoka", "Kitakyushu", "Kurume", "Iizuka"]}
+      ]
+    },
+    {
+      "name": "Kenya",
+      "code": "KE",
+      "states": [
+        {"name": "Nairobi", "cities": ["Nairobi"]},
+        {"name": "Mombasa", "cities": ["Mombasa", "Bamburi", "Changamwe"]},
+        {"name": "Kiambu", "cities": ["Thika", "Kikuyu", "Kiambu", "Ruiru"]},
+        {"name": "Nakuru", "cities": ["Nakuru", "Naivasha", "Njoro"]}
+      ]
+    },
+    {
+      "name": "Malaysia",
+      "code": "MY",
+      "states": [
+        {"name": "Selangor", "cities": ["Petaling Jaya", "Shah Alam", "Klang", "Subang Jaya", "Ampang"]},
+        {"name": "Johor", "cities": ["Johor Bahru", "Skudai", "Batu Pahat", "Muar"]},
+        {"name": "Kuala Lumpur", "cities": ["Kuala Lumpur"]},
+        {"name": "Penang", "cities": ["George Town", "Butterworth", "Bukit Mertajam", "Nibong Tebal"]},
+        {"name": "Perak", "cities": ["Ipoh", "Taiping", "Teluk Intan", "Sitiawan"]},
+        {"name": "Sabah", "cities": ["Kota Kinabalu", "Sandakan", "Tawau", "Lahad Datu"]},
+        {"name": "Sarawak", "cities": ["Kuching", "Miri", "Sibu", "Bintulu"]}
+      ]
+    },
+    {
+      "name": "Mexico",
+      "code": "MX",
+      "states": [
+        {"name": "Mexico City", "cities": ["Mexico City", "Iztapalapa", "Gustavo A. Madero", "Álvaro Obregón"]},
+        {"name": "Jalisco", "cities": ["Guadalajara", "Zapopan", "Tlaquepaque", "Tonalá", "Puerto Vallarta"]},
+        {"name": "Nuevo León", "cities": ["Monterrey", "Guadalupe", "San Nicolás de los Garza", "Apodaca"]},
+        {"name": "Puebla", "cities": ["Puebla", "Tehuacán", "San Martín Texmelucan"]},
+        {"name": "Guanajuato", "cities": ["León", "Irapuato", "Celaya", "Salamanca"]},
+        {"name": "Veracruz", "cities": ["Veracruz", "Xalapa", "Coatzacoalcos", "Poza Rica"]}
+      ]
+    },
+    {
+      "name": "Morocco",
+      "code": "MA",
+      "states": [
+        {"name": "Casablanca-Settat", "cities": ["Casablanca", "Mohammedia", "El Jadida", "Settat"]},
+        {"name": "Rabat-Salé-Kénitra", "cities": ["Rabat", "Salé", "Kenitra", "Témara"]},
+        {"name": "Fès-Meknès", "cities": ["Fès", "Meknès", "Taza", "Sefrou"]},
+        {"name": "Marrakesh-Safi", "cities": ["Marrakech", "Safi", "El Kelaa des Sraghna"]}
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "code": "NL",
+      "states": [
+        {"name": "North Holland", "cities": ["Amsterdam", "Haarlem", "Zaanstad", "Haarlemmermeer", "Alkmaar"]},
+        {"name": "South Holland", "cities": ["Rotterdam", "The Hague", "Zoetermeer", "Leiden", "Dordrecht"]},
+        {"name": "North Brabant", "cities": ["Eindhoven", "Tilburg", "Breda", "'s-Hertogenbosch", "Helmond"]},
+        {"name": "Utrecht", "cities": ["Utrecht", "Amersfoort", "Veenendaal", "Nieuwegein"]},
+        {"name": "Gelderland", "cities": ["Nijmegen", "Arnhem", "Apeldoorn", "Ede"]}
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZ",
+      "states": [
+        {"name": "Auckland", "cities": ["Auckland", "Manukau", "North Shore", "Waitakere"]},
+        {"name": "Wellington", "cities": ["Wellington", "Lower Hutt", "Porirua", "Upper Hutt"]},
+        {"name": "Canterbury", "cities": ["Christchurch", "Timaru", "Ashburton"]},
+        {"name": "Waikato", "cities": ["Hamilton", "Cambridge", "Te Awamutu", "Tokoroa"]}
+      ]
+    },
+    {
+      "name": "Nigeria",
+      "code": "NG",
+      "states": [
+        {"name": "Lagos", "cities": ["Lagos", "Ikeja", "Epe", "Ikorodu", "Badagry"]},
+        {"name": "Kano", "cities": ["Kano"]},
+        {"name": "Oyo", "cities": ["Ibadan", "Ogbomoso", "Oyo", "Iseyin"]},
+        {"name": "Rivers", "cities": ["Port Harcourt", "Obio-Akpor", "Bonny", "Okrika"]},
+        {"name": "Kaduna", "cities": ["Kaduna", "Zaria", "Kafanchan"]},
+        {"name": "Abuja", "cities": ["Abuja"]}
+      ]
+    },
+    {
+      "name": "Norway",
+      "code": "NO",
+      "states": [
+        {"name": "Oslo", "cities": ["Oslo"]},
+        {"name": "Viken", "cities": ["Drammen", "Fredrikstad", "Sarpsborg", "Moss"]},
+        {"name": "Rogaland", "cities": ["Stavanger", "Sandnes", "Haugesund"]},
+        {"name": "Vestland", "cities": ["Bergen", "Askøy", "Straume"]}
+      ]
+    },
+    {
+      "name": "Pakistan",
+      "code": "PK",
+      "states": [
+        {"name": "Punjab", "cities": ["Lahore", "Faisalabad", "Rawalpindi", "Multan", "Gujranwala", "Sialkot"]},
+        {"name": "Sindh", "cities": ["Karachi", "Hyderabad", "Sukkur", "Larkana", "Nawabshah"]},
+        {"name": "Khyber Pakhtunkhwa", "cities": ["Peshawar", "Mardan", "Abbottabad", "Mingora", "Kohat"]},
+        {"name": "Balochistan", "cities": ["Quetta", "Turbat", "Hub", "Khuzdar"]},
+        {"name": "Islamabad", "cities": ["Islamabad"]}
+      ]
+    },
+    {
+      "name": "Peru",
+      "code": "PE",
+      "states": [
+        {"name": "Lima", "cities": ["Lima", "Callao", "San Juan de Lurigancho", "Villa El Salvador"]},
+        {"name": "Arequipa", "cities": ["Arequipa", "Cayma", "Cerro Colorado"]},
+        {"name": "La Libertad", "cities": ["Trujillo", "Chimbote", "Huanchaco"]},
+        {"name": "Cusco", "cities": ["Cusco", "Sicuani", "Quillabamba"]}
+      ]
+    },
+    {
+      "name": "Philippines",
+      "code": "PH",
+      "states": [
+        {"name": "Metro Manila", "cities": ["Manila", "Quezon City", "Caloocan", "Makati", "Pasig", "Taguig"]},
+        {"name": "Calabarzon", "cities": ["Calamba", "Antipolo", "Lipa", "Batangas City", "Santa Rosa"]},
+        {"name": "Central Luzon", "cities": ["Angeles", "San Fernando", "Olongapo", "Cabanatuan"]},
+        {"name": "Central Visayas", "cities": ["Cebu City", "Mandaue", "Lapu-Lapu", "Talisay"]},
+        {"name": "Davao", "cities": ["Davao City", "Tagum", "Panabo", "Digos"]}
+      ]
+    },
+    {
+      "name": "Poland",
+      "code": "PL",
+      "states": [
+        {"name": "Masovian", "cities": ["Warsaw", "Radom", "Płock", "Siedlce"]},
+        {"name": "Silesian", "cities": ["Katowice", "Częstochowa", "Sosnowiec", "Gliwice", "Zabrze"]},
+        {"name": "Greater Poland", "cities": ["Poznań", "Kalisz", "Konin", "Piła"]},
+        {"name": "Lesser Poland", "cities": ["Kraków", "Tarnów", "Nowy Sącz", "Oświęcim"]},
+        {"name": "Lower Silesian", "cities": ["Wrocław", "Wałbrzych", "Legnica", "Jelenia Góra"]}
+      ]
+    },
+    {
+      "name": "Portugal",
+      "code": "PT",
+      "states": [
+        {"name": "Lisbon", "cities": ["Lisbon", "Amadora", "Queluz", "Loures"]},
+        {"name": "Porto", "cities": ["Porto", "Vila Nova de Gaia", "Matosinhos", "Gondomar"]},
+        {"name": "Setúbal", "cities": ["Almada", "Setúbal", "Barreiro", "Seixal"]},
+        {"name": "Braga", "cities": ["Braga", "Guimarães", "Barcelos", "Famalicão"]}
+      ]
+    },
+    {
+      "name": "Romania",
+      "code": "RO",
+      "states": [
+        {"name": "Bucharest", "cities": ["Bucharest"]},
+        {"name": "Ilfov", "cities": ["Voluntari", "Popești-Leordeni", "Pantelimon"]},
+        {"name": "Cluj", "cities": ["Cluj-Napoca", "Turda", "Dej", "Câmpia Turzii"]},
+        {"name": "Timiș", "cities": ["Timișoara", "Lugoj", "Sânnicolau Mare"]}
+      ]
+    },
+    {
+      "name": "Russia",
+      "code": "RU",
+      "states": [
+        {"name": "Moscow", "cities": ["Moscow"]},
+        {"name": "Moscow Oblast", "cities": ["Balashikha", "Khimki", "Podolsk", "Mytishchi", "Lyubertsy"]},
+        {"name": "Saint Petersburg", "cities": ["Saint Petersburg"]},
+        {"name": "Krasnodar Krai", "cities": ["Krasnodar", "Sochi", "Novorossiysk", "Armavir"]},
+        {"name": "Sverdlovsk Oblast", "cities": ["Yekaterinburg", "Nizhny Tagil", "Kamensk-Uralsky"]},
+        {"name": "Rostov Oblast", "cities": ["Rostov-on-Don", "Taganrog", "Shakhty", "Volgodonsk"]}
+      ]
+    },
+    {
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "states": [
+        {"name": "Riyadh", "cities": ["Riyadh", "Al Kharj", "Diriyah", "Dawadmi"]},
+        {"name": "Makkah", "cities": ["Mecca", "Jeddah", "Taif", "Rabigh"]},
+        {"name": "Madinah", "cities": ["Medina", "Yanbu", "Al-Ula", "Badr"]},
+        {"name": "Eastern Province", "cities": ["Dammam", "Khobar", "Dhahran", "Jubail", "Hofuf"]},
+        {"name": "Asir", "cities": ["Abha", "Khamis Mushait", "Ahad Rafidah"]}
+      ]
+    },
+    {
+      "name": "Singapore",
+      "code": "SG",
+      "states": [
+        {"name": "Central", "cities": ["Singapore"]},
+        {"name": "East", "cities": ["Bedok", "Tampines", "Pasir Ris"]},
+        {"name": "North", "cities": ["Woodlands", "Yishun", "Sembawang"]},
+        {"name": "North-East", "cities": ["Hougang", "Sengkang", "Punggol"]},
+        {"name": "West", "cities": ["Jurong", "Choa Chu Kang", "Bukit Batok"]}
+      ]
+    },
+    {
+      "name": "South Africa",
+      "code": "ZA",
+      "states": [
+        {"name": "Gauteng", "cities": ["Johannesburg", "Pretoria", "Soweto", "Benoni", "Centurion"]},
+        {"name": "KwaZulu-Natal", "cities": ["Durban", "Pietermaritzburg", "Newcastle", "Richards Bay"]},
+        {"name": "Western Cape", "cities": ["Cape Town", "Stellenbosch", "Paarl", "George"]},
+        {"name": "Eastern Cape", "cities": ["Port Elizabeth", "East London", "Mthatha", "Uitenhage"]}
+      ]
+    },
+    {
+      "name": "South Korea",
+      "code": "KR",
+      "states": [
+        {"name": "Seoul", "cities": ["Seoul"]},
+        {"name": "Busan", "cities": ["Busan"]},
+        {"name": "Incheon", "cities": ["Incheon"]},
+        {"name": "Daegu", "cities": ["Daegu"]},
+        {"name": "Gyeonggi", "cities": ["Suwon", "Yongin", "Goyang", "Seongnam", "Bucheon"]},
+        {"name": "Gangwon", "cities": ["Chuncheon", "Wonju", "Gangneung", "Sokcho"]}
+      ]
+    },
+    {
+      "name": "Spain",
+      "code": "ES",
+      "states": [
+        {"name": "Madrid", "cities": ["Madrid", "Móstoles", "Alcalá de Henares", "Fuenlabrada", "Leganés"]},
+        {"name": "Catalonia", "cities": ["Barcelona", "Hospitalet de Llobregat", "Terrassa", "Badalona", "Sabadell"]},
+        {"name": "Andalusia", "cities": ["Seville", "Málaga", "Córdoba", "Granada", "Jerez de la Frontera"]},
+        {"name": "Valencia", "cities": ["Valencia", "Alicante", "Elche", "Castellón de la Plana"]},
+        {"name": "Basque Country", "cities": ["Bilbao", "Vitoria-Gasteiz", "San Sebastián", "Barakaldo"]}
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "code": "LK",
+      "states": [
+        {"name": "Western", "cities": ["Colombo", "Dehiwala-Mount Lavinia", "Moratuwa", "Negombo", "Gampaha", "Kalutara"]},
+        {"name": "Central", "cities": ["Kandy", "Matale", "Nuwara Eliya"]},
+        {"name": "Southern", "cities": ["Galle", "Matara", "Hambantota"]},
+        {"name": "Northern", "cities": ["Jaffna", "Kilinochchi", "Mannar", "Mullaitivu", "Vavuniya"]},
+        {"name": "Eastern", "cities": ["Trincomalee", "Batticaloa", "Ampara"]},
+        {"name": "North Western", "cities": ["Kurunegala", "Puttalam"]},
+        {"name": "North Central", "cities": ["Anuradhapura", "Polonnaruwa"]},
+        {"name": "Uva", "cities": ["Badulla", "Monaragala"]},
+        {"name": "Sabaragamuwa", "cities": ["Ratnapura", "Kegalle"]}
+      ]
+    },
+    {
+      "name": "Sweden",
+      "code": "SE",
+      "states": [
+        {"name": "Stockholm", "cities": ["Stockholm", "Sollentuna", "Huddinge", "Haninge", "Järfälla"]},
+        {"name": "Västra Götaland", "cities": ["Gothenburg", "Borås", "Mölndal", "Trollhättan"]},
+        {"name": "Skåne", "cities": ["Malmö", "Helsingborg", "Lund", "Kristianstad"]},
+        {"name": "Uppsala", "cities": ["Uppsala", "Enköping", "Håbo"]}
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "code": "CH",
+      "states": [
+        {"name": "Zurich", "cities": ["Zurich", "Winterthur", "Uster", "Dübendorf"]},
+        {"name": "Bern", "cities": ["Bern", "Biel/Bienne", "Thun", "Köniz"]},
+        {"name": "Geneva", "cities": ["Geneva"]},
+        {"name": "Basel-City", "cities": ["Basel"]}
+      ]
+    },
+    {
+      "name": "Taiwan",
+      "code": "TW",
+      "states": [
+        {"name": "Taipei", "cities": ["Taipei"]},
+        {"name": "New Taipei", "cities": ["Banqiao", "Zhonghe", "Yonghe", "Xindian"]},
+        {"name": "Taichung", "cities": ["Taichung"]},
+        {"name": "Kaohsiung", "cities": ["Kaohsiung"]},
+        {"name": "Tainan", "cities": ["Tainan"]}
+      ]
+    },
+    {
+      "name": "Thailand",
+      "code": "TH",
+      "states": [
+        {"name": "Bangkok", "cities": ["Bangkok"]},
+        {"name": "Chiang Mai", "cities": ["Chiang Mai", "Lamphun", "Lampang"]},
+        {"name": "Nonthaburi", "cities": ["Nonthaburi", "Pak Kret"]},
+        {"name": "Chon Buri", "cities": ["Pattaya", "Chonburi", "Si Racha"]},
+        {"name": "Khon Kaen", "cities": ["Khon Kaen"]}
+      ]
+    },
+    {
+      "name": "Turkey",
+      "code": "TR",
+      "states": [
+        {"name": "Istanbul", "cities": ["Istanbul", "Beyoğlu", "Kadıköy", "Üsküdar", "Şişli"]},
+        {"name": "Ankara", "cities": ["Ankara", "Çankaya", "Keçiören", "Mamak"]},
+        {"name": "Izmir", "cities": ["Izmir", "Konak", "Bornova", "Karşıyaka"]},
+        {"name": "Bursa", "cities": ["Bursa", "Osmangazi", "Nilüfer", "Yıldırım"]},
+        {"name": "Antalya", "cities": ["Antalya", "Alanya", "Manavgat", "Kemer"]}
+      ]
+    },
+    {
+      "name": "Ukraine",
+      "code": "UA",
+      "states": [
+        {"name": "Kyiv", "cities": ["Kyiv"]},
+        {"name": "Kharkiv", "cities": ["Kharkiv"]},
+        {"name": "Odesa", "cities": ["Odesa", "Bilhorod-Dnistrovskyi", "Chornomorsk"]},
+        {"name": "Dnipropetrovsk", "cities": ["Dnipro", "Kryvyi Rih", "Kamianske"]},
+        {"name": "Lviv", "cities": ["Lviv", "Drohobych", "Chervonograd"]}
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "states": [
+        {"name": "Dubai", "cities": ["Dubai", "Deira", "Bur Dubai"]},
+        {"name": "Abu Dhabi", "cities": ["Abu Dhabi", "Al Ain", "Al Ruwais"]},
+        {"name": "Sharjah", "cities": ["Sharjah", "Kalba", "Khor Fakkan"]},
+        {"name": "Ajman", "cities": ["Ajman", "Manama"]},
+        {"name": "Ras Al Khaimah", "cities": ["Ras Al Khaimah", "Dafan Al Khor"]}
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GB",
+      "states": [
+        {"name": "England", "cities": ["London", "Birmingham", "Manchester", "Liverpool", "Leeds", "Sheffield", "Bristol"]},
+        {"name": "Scotland", "cities": ["Edinburgh", "Glasgow", "Aberdeen", "Dundee"]},
+        {"name": "Wales", "cities": ["Cardiff", "Swansea", "Newport", "Wrexham"]},
+        {"name": "Northern Ireland", "cities": ["Belfast", "Derry", "Lisburn", "Newry"]}
+      ]
+    },
+    {
+      "name": "United States",
+      "code": "US",
+      "states": [
+        {"name": "California", "cities": ["Los Angeles", "San Diego", "San Jose", "San Francisco", "Fresno", "Sacramento"]},
+        {"name": "Texas", "cities": ["Houston", "San Antonio", "Dallas", "Austin", "Fort Worth", "El Paso"]},
+        {"name": "Florida", "cities": ["Jacksonville", "Miami", "Tampa", "Orlando", "St. Petersburg"]},
+        {"name": "New York", "cities": ["New York City", "Buffalo", "Rochester", "Yonkers", "Syracuse"]},
+        {"name": "Pennsylvania", "cities": ["Philadelphia", "Pittsburgh", "Allentown", "Erie"]},
+        {"name": "Illinois", "cities": ["Chicago", "Aurora", "Naperville", "Joliet", "Rockford"]},
+        {"name": "Ohio", "cities": ["Columbus", "Cleveland", "Cincinnati", "Toledo", "Akron"]},
+        {"name": "Georgia", "cities": ["Atlanta", "Augusta", "Columbus", "Savannah", "Athens"]},
+        {"name": "North Carolina", "cities": ["Charlotte", "Raleigh", "Greensboro", "Durham", "Winston-Salem"]},
+        {"name": "Michigan", "cities": ["Detroit", "Grand Rapids", "Warren", "Sterling Heights"]}
+      ]
+    },
+    {
+      "name": "Venezuela",
+      "code": "VE",
+      "states": [
+        {"name": "Capital", "cities": ["Caracas"]},
+        {"name": "Zulia", "cities": ["Maracaibo", "Cabimas", "San Francisco"]},
+        {"name": "Carabobo", "cities": ["Valencia", "Puerto Cabello", "Guacara"]},
+        {"name": "Miranda", "cities": ["Los Teques", "Guarenas", "Guatire"]}
+      ]
+    },
+    {
+      "name": "Vietnam",
+      "code": "VN",
+      "states": [
+        {"name": "Hanoi", "cities": ["Hanoi"]},
+        {"name": "Ho Chi Minh City", "cities": ["Ho Chi Minh City", "Thủ Đức", "District 1"]},
+        {"name": "Da Nang", "cities": ["Da Nang", "Hải Châu", "Liên Chiểu"]},
+        {"name": "Hai Phong", "cities": ["Hai Phong", "Hồng Bàng", "Lê Chân"]}
+      ]
+    }
+  ]
+}
